@@ -24,6 +24,8 @@
 
 - Under &nbsp; `Date range` &nbsp; Select &nbsp; **All time**
 
+- **(Optional)**: &nbsp; Follow the &nbsp; `! RECOMMENDED STEPS !` &nbsp; below before proceeding
+
 - Once that's all done click &nbsp; `StartExport` &nbsp; & wait for a confirmation email from Meta to download your .zip
 
 - Once you have downloaded your .zip file, unzip it, open the unzipped file, go to &nbsp; **connections** &nbsp; then &nbsp; **followers_and_following**
@@ -47,4 +49,4 @@
 - Under &nbsp; `Customize information` &nbsp; Select &nbsp; **Clear all** &nbsp; for all fields and only leave the checkbox for &nbsp;  `Followers & following` &nbsp; marked &nbsp; (unless you want ALL of your data, lol)
 
 - Under &nbsp; `Quality` &nbsp; Select &nbsp; **Lower quality** &nbsp;
-	(doesn't do anything because we don't export images, just makes the request process faster) 
+	(doesn't do anything because we don't export images, just makes the request process a little faster) 

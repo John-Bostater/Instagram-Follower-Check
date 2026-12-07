@@ -27,7 +27,7 @@ You first must adhere to the following folder structure as shown below to get th
 
 **Important** <br>
 
-`You will have to gather followers.json and following.json via the Instructions link below`
+`You will have to gather followers.json and following.json by following the steps described in the Instructions link below`
 
 [**Click here to Access the Instructions**](info/gatheringUserData.md)
 
