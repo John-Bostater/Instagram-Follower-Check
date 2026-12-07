@@ -7,17 +7,20 @@ Data processing for a user's Followers & Following, created this since some info
 
 
 ## **How to run / Usage**
-You first must adhere to the following folder structure
+You first must adhere to the following folder structure as shown below
 
-	<ParentDirectory>/
-	│
-	├──	followerCheck.py
-	│
-	├──	user-data/
-	│   	├── followers.json
-	│   	└── following.json
+<img src="./images/DirectoryExample.png" alt="Description">
 
-**Note:**	&nbsp; *You do not need to name the parent directory* **ParentDirectory** *any name will work <br> &nbsp; &nbsp; (i.e. Parent Directory could be: Downloads, Documents, Desktop, etc.)* <br>
+<br>
+
+
+### **Contents of user data Directory**<br>
+
+	user-data/
+	├── followers.json
+	└── following.json
+
+**Note:** &nbsp; *The naming of the Parent Directory does **NOT** matter for this to run, could be: Downloads, Documents, Desktop, etc. anything works!* <br>
 
 <br>
 
