@@ -1,24 +1,43 @@
 # **Instagram Follower Check**
-Data processing for a user's Follwers & Following, created this since some information is not easily accessible from instagram & is easier to automate.
+**[Compatible with]:** Windows, Mac, Linux <br>
+
+Data processing for a user's Followers & Following, created this since some information is not easily accessible from instagram & is just easier to automate or see in plaintext.
 
 <br>
 
 
-## **Before you run**
+## **How to run / Usage**
+You first must adhere to the following folder structure
+
+	<ParentDirectory>/
+	│
+	├──	followerCheck.py
+	│
+	├──	user-data/
+	│   	├── followers.json
+	│   	└── following.json
+
+**Note:**	&nbsp; *You do not need to name the parent directory* **ParentDirectory** *any name will work <br> &nbsp; &nbsp; (i.e. Parent Directory could be: Downloads, Documents, Desktop, etc.)* <br>
+
+<br>
+
+Once you comply with the folder structure, simply execute the script with a python compiler as such:
+
 	python followerCheck.py
 
-<br>
-
-
-## *Usage / How to run*
-	python followerCheck.py
 
 <br>
 
 
-## *Notes*
+## ***Notes***
 
-### *Choice #2 data:*
+### Choice #2 data:
 	Green = User IS following you back
 
 	Red = User is NOT following you back
+<br>
+
+### Choice #3 data:
+	Green = You ARE following the user back
+
+	Red = You are NOT following the user back
