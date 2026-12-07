@@ -7,14 +7,14 @@ Data processing for a user's Followers & Following, created this since some info
 
 
 ## **How to run / Usage**
-You first must adhere to the following folder structure as shown below
+You first must adhere to the following folder structure as shown below to get the program to run. 
 
 <img src="./images/DirectoryExample.png" alt="Description">
 
+
 <br>
 
-
-### **Contents of user data Directory**<br>
+**Contents of the Directory &nbsp; user-data**<br>
 
 	user-data/
 	├── followers.json
@@ -23,6 +23,16 @@ You first must adhere to the following folder structure as shown below
 **Note:** &nbsp; *The naming of the Parent Directory does **NOT** matter for this to run, could be: Downloads, Documents, Desktop, etc. anything works!* <br>
 
 <br>
+
+
+**Important** <br>
+
+`You will have to gather followers.json and following.json via the Instructions link below`
+
+[**Click here to Access the Instructions**](info/gatheringUserData.md)
+
+<br>
+
 
 Once you comply with the folder structure, simply execute the script with a python compiler as such:
 

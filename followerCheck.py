@@ -178,6 +178,6 @@ while True:
 
 		#[Default Case]
 		#	User Error, just clear the terminal as the user will be reprompted above
-		case _: ClearTerminal(), print('\033[31mERROR\033[0m  Must enter a valid number [0-3]', end='')
+		case _: ClearTerminal(), print('\033[31mERROR\033[0m  Must enter a valid number [0-4]', end='')
 
 #-----------------------------------------------------------------------------------------------------------------------------------------
