@@ -3,6 +3,8 @@
 
 Data processing for a user's Followers & Following, created this since some information is not easily accessible from instagram & is just easier to automate or see in plaintext.
 
+[**Privacy Statement**](info/PrivacyStatement.md)
+
 <br>
 
 
