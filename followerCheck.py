@@ -25,6 +25,13 @@ import subprocess
 #[Variables]
 #-----------------------------------------------------------
 
+#List of Followers
+followersList = []
+
+#List of Following
+followingList = []
+
+
 #UI String
 uiString = '''
 
@@ -33,7 +40,8 @@ Instagram Follower Check
 0: See all Current Followers
 1: See all Current Following
 2: See who you follow that doesn't follow you back
-\033[31m3: Exit\033[0m
+3: See who follows you that you don't follow back
+\033[31m4: Exit\033[0m
 --------------------------------------------------
 
 What would you like to do? [0-3]: '''
@@ -76,14 +84,14 @@ while True:
 	match(userChoice):
 
 
-		#See all Current Followers
+		#[Current Followers]
 		case 0: 
 
 			#Clear the user's choice
 			ClearTerminal()
 
 
-			#Open and process the output to collect as JSON format
+			#Process data in JSON formatting
 			with open('user-data\\followers.json', 'r') as followerJsonData:
 						
 				#Parse over all persons in the  .json and print their usernames
@@ -93,14 +101,14 @@ while True:
 					print(parsedFollower["string_list_data"][0]["value"])
 
 
-
-		#See all current Following
+		#[Current Following]
 		case 1: 
 
 			#Clear the user's choice
 			ClearTerminal()
 
-			#Open and process the output to collect as JSON format
+
+			#Process data in JSON formatting
 			with open('user-data\\following.json', 'r') as followingJson:
 						
 				#Parse over all persons in the  .json and print their usernames
@@ -110,8 +118,64 @@ while True:
 					print(parsedFollowing["title"])
 
 
+		#[See users you follow who do NOT follow you back]
+		case 2: 
+
+			#Clear the user's choice
+			ClearTerminal()
+
+
+			#[Collect Following]
+			with open('user-data\\following.json', 'r') as followingJson:
+						
+				#Parse over all persons in the  .json and print their usernames
+				for parsedFollowing in json.load(followingJson)["relationships_following"]:
+
+					#Name of the user you are following
+					followingList.append(parsedFollowing["title"])
+
+			#Organize Alphabetically
+			followingList.sort(key=str.lower)			
+
+
+			#[Collect Followers]
+			with open('user-data\\followers.json', 'r') as followerJsonData:
+						
+				#Parse over all persons in the  .json and print their usernames
+				for parsedFollower in json.load(followerJsonData):
+
+					#Load the JSON data
+					followersList.append(parsedFollower["string_list_data"][0]["value"])
+
+			#Organize Alphabetically
+			followersList.sort(key=str.lower)			
+
+
+			#Statement
+			print("People you follow who do NOT follow you back\n")
+
+			#[Parse Following & Check Against Followers]
+			for parsedFollowing in followingList:			
+
+				#User DOES follow you back (name printed in green)
+				if(parsedFollowing in followersList): print(f"\033[32m{parsedFollowing}\033[0m");
+
+				#User does NOT follow you back (name printed in red)
+				else: print(f"\033[31m{parsedFollowing}\033[0m");
+
+
+		#[See users who follow you that you do NOT follow back]
+		case 3:
+
+			#Clear the user's choice
+			ClearTerminal()
+
+			#PLACEHOLDER!!
+			print('Function has yet to be completed')
+
+
 		#Exit the program
-		case 3: 
+		case 4: 
 			
 			#Clear the terminal
 			ClearTerminal() 
