@@ -1,7 +1,9 @@
 ## **Instructions for gathering your followers & following list as a JSON**
 
 
-- Go to your Profile so it is within view
+- Open &nbsp; `Instagram`
+
+- Click on your &nbsp; `Profile / Profile Picture` &nbsp; so it is within view (bottom-right most icon on mobile)
 
 - Click the &nbsp; `Three Vertically aligned Horizontal Lines` &nbsp; on the top right of the view
 
